@@ -607,6 +607,18 @@
       "evaluation_cases": [
         "agency-role-selection-001"
       ]
+    },
+    "heart-puzzle-sublimation": {
+      "domain": "tribe",
+      "owner": "tribe",
+      "path": "tribe/skills/heart-puzzle-sublimation/SKILL.md",
+      "version": "0.1.0",
+      "status": "alpha",
+      "requires_before": [],
+      "recommends_next": [
+        "print-ready-qa"
+      ],
+      "evaluation_cases": []
     }
   },
   "workflows": {
@@ -827,6 +839,24 @@
         "seo-operations",
         "local-lead-research",
         "agency-role-selection"
+      ]
+    },
+    "heart-puzzle-sublimation": {
+      "path": "workflows/tribe/heart-puzzle-sublimation.md",
+      "status": "alpha",
+      "steps": [
+        "heart-puzzle-sublimation",
+        "image-analysis",
+        "image-generation",
+        "image-editing",
+        "resize-to-print",
+        "print-ready-qa"
+      ],
+      "conditional_steps": [
+        "image-analysis",
+        "image-generation",
+        "image-editing",
+        "resize-to-print"
       ]
     }
   }

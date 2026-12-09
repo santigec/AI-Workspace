@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="197mm" height="195mm" viewBox="0 0 197 195">
+  <title>Plantilla de arte para rompecabezas corazón 197 x 195 mm</title>
+  <desc>Extensión horizontal total de 2 mm sobre el contorno físico, equivalente a 1 mm por lado al centrar.</desc>
+  <g transform="scale(1.01025641025641 1)">
+    <path d="M 97.5 15 C 110 1 129 0 146.25 0 C 177 0 195 25 195 60 C 195 105 178 132 157.5 150 C 136 169 116 184 97.5 195 C 79 184 59 169 37.5 150 C 17 132 0 105 0 60 C 0 25 18 0 48.75 0 C 66 0 85 1 97.5 15 Z" fill="none" stroke="#000" stroke-width="0.25" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>
