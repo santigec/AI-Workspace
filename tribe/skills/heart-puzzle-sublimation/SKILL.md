@@ -11,7 +11,7 @@ Activa este skill para crear o adaptar arte plano destinado al rompecabezas cora
 
 ## Hard Rules
 
-- Conserva la geometría física: 195 x 195 mm, entrante superior de 15 mm, ancho máximo de 195 mm a 60 mm desde arriba y ancho de 120 mm a 45 mm desde la punta inferior.
+- Conserva la geometría física canónica v2: 195 x 195 mm, entrante superior de 9.2 mm, ancho máximo de 195 mm aproximadamente a 62 mm desde arriba y ancho de 108.4 mm a 45 mm desde la punta inferior.
 - Produce el arte de sublimación a **197 x 195 mm**: 2 mm adicionales en el ancho total, centrados como 1 mm por lado. No cambies la altura.
 - Mantén rostros, texto, logos y detalles críticos dentro de la silueta física de 195 x 195 mm. Usa la extensión lateral solo para fondo y elementos recortables.
 - No estires referencias para llenar el corazón; reencuadra, extiende el fondo o recompón sin deformar sujetos.

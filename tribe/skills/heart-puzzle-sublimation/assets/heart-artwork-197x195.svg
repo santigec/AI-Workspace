@@ -3,6 +3,6 @@
   <title>Plantilla de arte para rompecabezas corazón 197 x 195 mm</title>
   <desc>Extensión horizontal total de 2 mm sobre el contorno físico, equivalente a 1 mm por lado al centrar.</desc>
   <g transform="scale(1.01025641025641 1)">
-    <path d="M 97.5 15 C 110 1 129 0 146.25 0 C 177 0 195 25 195 60 C 195 105 178 132 157.5 150 C 136 169 116 184 97.5 195 C 79 184 59 169 37.5 150 C 17 132 0 105 0 60 C 0 25 18 0 48.75 0 C 66 0 85 1 97.5 15 Z" fill="none" stroke="#000" stroke-width="0.25" vector-effect="non-scaling-stroke"/>
+    <path d="M 97.5 9.2 C 110 3 132 0 145.2 0 C 188.9 3.9 194.7 47.2 195 60 C 195 88.5 181.9 113 163.9 135 C 150.7 151.1 119.3 190.6 97.5 195 C 75.7 190.6 44.3 151.1 31.1 135 C 13.1 113 0 88.5 0 60 C 0.3 47.2 6.1 3.9 49.8 0 C 63 0 85 3 97.5 9.2 Z" fill="none" stroke="#000" stroke-width="0.25" vector-effect="non-scaling-stroke"/>
   </g>
 </svg>
