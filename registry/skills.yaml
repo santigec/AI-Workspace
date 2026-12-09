@@ -612,7 +612,7 @@
       "domain": "tribe",
       "owner": "tribe",
       "path": "tribe/skills/heart-puzzle-sublimation/SKILL.md",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "alpha",
       "requires_before": [],
       "recommends_next": [

@@ -12,6 +12,12 @@ Resultado: DRAFT / REQUIERE_CORRECCIÓN / PRINT_READY
 - [ ] Ancho de 108.4 mm verificado a 45 mm desde la punta inferior.
 - [ ] Rostros, texto, logos y detalles críticos dentro del contorno físico.
 - [ ] Referencias reencuadradas sin estiramiento ni deformación.
+- [ ] Imagen central tratada según su rol: foto completa preservada, sujeto extraído con bordes naturales o arte nuevo coherente.
+- [ ] Rostros, manos, cabello, ropa y tonos de piel conservados cuando corresponde.
+- [ ] Fondo continuo hasta el perímetro, sin rectángulos visibles, bordes blancos accidentales ni huecos laterales.
+- [ ] Marco y adornos integrados con iluminación, color y profundidad coherentes; no compiten con el foco.
+- [ ] Texto exacto, legible y con jerarquía; alejado del entrante, la punta y los bordes.
+- [ ] UI, precio, cursor y elementos comerciales eliminados cuando la fuente era una captura.
 - [ ] Sin líneas internas de piezas, cotas, contornos ni guías visibles en el arte final.
 - [ ] Texto exacto, ortografía y orientación comprobados.
 - [ ] Dimensiones y resolución efectiva medidas: ____________________.

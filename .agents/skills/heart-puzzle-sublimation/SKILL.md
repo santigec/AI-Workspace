@@ -13,6 +13,7 @@ Activa este acceso para pedidos de sublimación de rompecabezas con forma de cor
 
 - Lee y aplica el [skill de dominio](../../../tribe/skills/heart-puzzle-sublimation/SKILL.md) y todas sus referencias.
 - Conserva la geometría física de 195 x 195 mm y entrega arte de 197 x 195 mm con 2 mm extra solo en el ancho total.
+- Aplica tratamiento profesional de imagen central, fondo, marco, adornos y texto; la lógica visual de taza no sustituye la geometría del corazón.
 - No deformes referencias ni inventes líneas internas de piezas o parámetros de producción.
 
 ## Decision Gates
