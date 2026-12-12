@@ -12,6 +12,22 @@
     "packaging_label": {
       "width_mm": 205,
       "height_mm": 95
+    },
+    "a3_portrait": {
+      "width_mm": 297,
+      "height_mm": 420
+    },
+    "a5_portrait": {
+      "width_mm": 148,
+      "height_mm": 210
+    },
+    "side_label_65": {
+      "width_mm": 205,
+      "height_mm": 65
+    },
+    "side_label_62": {
+      "width_mm": 205,
+      "height_mm": 62
     }
   },
   "components": [
@@ -19,25 +35,29 @@
       "id": "front_cover",
       "label": "Portada frontal",
       "profile": "a4_portrait",
-      "low_ink": false
+      "low_ink": false,
+      "number": 1
     },
     {
       "id": "back_cover",
       "label": "Portada posterior",
       "profile": "a4_portrait",
-      "low_ink": false
+      "low_ink": false,
+      "number": 2
     },
     {
       "id": "inside_front_cover",
-      "label": "Reverso interior de portada frontal",
+      "label": "Guarda interior delantera",
       "profile": "a4_portrait",
-      "low_ink": true
+      "low_ink": false,
+      "number": 3
     },
     {
       "id": "inside_back_cover",
-      "label": "Reverso interior de portada posterior",
+      "label": "Guarda interior posterior",
       "profile": "a4_portrait",
-      "low_ink": true
+      "low_ink": false,
+      "number": 4
     },
     {
       "id": "personal_data",
@@ -46,25 +66,88 @@
       "low_ink": true,
       "fields": [
         "Nombre completo",
+        "Fecha de nacimiento",
+        "Dirección",
         "Teléfono",
-        "Correo",
+        "Correo electrónico",
+        "Número de identificación",
+        "Institución educativa",
+        "Ocupación",
         "Contacto de emergencia",
-        "Teléfono de emergencia"
-      ]
+        "Teléfono de emergencia",
+        "Alergias / condiciones médicas",
+        "Otras notas"
+      ],
+      "number": 5,
+      "watermark_opacity": 0.085
     },
     {
       "id": "calendar_current",
       "label": "Calendario del primer año",
       "profile": "a4_portrait",
-      "low_ink": true
+      "low_ink": true,
+      "number": 6,
+      "watermark_opacity": 0.045
     },
     {
       "id": "calendar_next",
       "label": "Calendario del segundo año",
       "profile": "a4_portrait",
-      "low_ink": true
+      "low_ink": true,
+      "number": 7,
+      "watermark_opacity": 0.045
     },
     {
+      "id": "grid_page",
+      "label": "Hoja cuadriculada",
+      "profile": "a4_portrait",
+      "low_ink": true,
+      "ruling": "grid",
+      "central_thematic_watermark": true,
+      "number": 8,
+      "watermark_opacity": 0.115,
+      "grid_mm": 5,
+      "notes_lines": 3
+    },
+    {
+      "id": "important_notes",
+      "label": "Notas importantes",
+      "profile": "a4_portrait",
+      "low_ink": true,
+      "ruling": "lined",
+      "number": 9,
+      "watermark_opacity": 0.045
+    },
+    {
+      "id": "agenda_label",
+      "label": "Etiqueta principal de agenda",
+      "profile": "agenda_label",
+      "low_ink": false,
+      "number": 10
+    },
+    {
+      "id": "packaging_label",
+      "label": "Etiqueta complementaria de empaque",
+      "profile": "packaging_label",
+      "low_ink": false,
+      "number": 11
+    }
+  ],
+  "notes": [
+    "A4 vertical por defecto. Las páginas admiten A3, A5 y medidas personalizadas. Las etiquetas conservan sus propias dimensiones.",
+    "Usar la fecha de Quito indicada en order_id: año actual y siguiente; en diciembre, los dos siguientes. Prevalecen los años explícitos.",
+    "Medidas de etiquetas confirmadas por el usuario; márgenes y parámetros de encuadernación pendientes por pedido.",
+    "El tamaño de cuadrícula, espaciado de líneas y opacidad del ejemplo son defaults de diseño ajustables, no especificaciones universales de imprenta."
+  ],
+  "optional_components": {
+    "side_label": {
+      "id": "side_label",
+      "label": "Etiqueta lateral",
+      "profile": "side_label_65",
+      "low_ink": false,
+      "number": 12
+    },
+    "important_activities": {
       "id": "important_activities",
       "label": "Actividades importantes",
       "profile": "a4_portrait",
@@ -77,32 +160,6 @@
         "Notas"
       ],
       "ruling": "lined"
-    },
-    {
-      "id": "grid_page",
-      "label": "Hoja cuadriculada",
-      "profile": "a4_portrait",
-      "low_ink": true,
-      "ruling": "grid",
-      "central_thematic_watermark": true
-    },
-    {
-      "id": "agenda_label",
-      "label": "Etiqueta principal de agenda",
-      "profile": "agenda_label",
-      "low_ink": false
-    },
-    {
-      "id": "packaging_label",
-      "label": "Etiqueta complementaria de empaque",
-      "profile": "packaging_label",
-      "low_ink": false
     }
-  ],
-  "notes": [
-    "Los nueve modelos A4 son verticales por confirmación del usuario el 2026-10-15.",
-    "Calcular años según la fecha del usuario salvo elección explícita.",
-    "Medidas de etiquetas confirmadas por el usuario; márgenes y parámetros de encuadernación pendientes por pedido.",
-    "El tamaño de cuadrícula, espaciado de líneas y opacidad del ejemplo son defaults de diseño ajustables, no especificaciones universales de imprenta."
-  ]
+  }
 }

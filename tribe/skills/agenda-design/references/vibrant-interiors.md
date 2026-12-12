@@ -17,7 +17,7 @@ La agenda debe sentirse como una colección ilustrada, no como una plantilla adm
 - Título ilustrado o lettering protagonista con contorno, volumen, degradado o brillo coherente con la referencia.
 - Marco perimetral reconocible con esquinas, remates laterales y pie coordinado.
 - Iconografía temática en controles o campos; no uses iconos genéricos si existe lenguaje propio del tema.
-- Personaje, emblema o escena como marca de agua de 4–12 % según contraste y prueba visual.
+- Personaje, emblema o escena como marca de agua de opacidad ajustada por pieza según la [guía de producción](produccion.md).
 - Dos o tres colores de acento intensos, con contraste reservado para títulos, fines de semana, divisores o llamadas.
 - Decoración distribuida: evita toda la energía arriba y una página vacía debajo.
 
@@ -26,7 +26,7 @@ La agenda debe sentirse como una colección ilustrada, no como una plantilla adm
 Antes de maquetar, registra:
 
 1. **Paleta:** 2–3 colores principales, 1 color de contraste y neutros.
-2. **Lettering:** tratamiento de títulos y nombre; no simules logos con una fuente común.
+2. **Lettering:** tratamiento de títulos y nombre; no simules logos con una fuente común. Los títulos de primera lectura deben derivar rasgos verificables de la referencia —caja, geometría, cortes, contadores, estrellas, contornos, volumen o degradado— y no limitarse a elegir una fuente decorativa.
 3. **Motivos:** 4–8 elementos reutilizables, por ejemplo estrellas, corazones, coronas, notas, rayos o formas propias del tema.
 4. **Marco:** lenguaje de esquinas, laterales y pie.
 5. **Ilustración:** personaje principal, pose/recorte y uso como marca de agua.
@@ -34,7 +34,13 @@ Antes de maquetar, registra:
 
 No cambies aleatoriamente esta gramática entre páginas. Varía la composición, no la identidad.
 
+### Sistema de títulos interiores
+
+Los títulos principales son composiciones ilustradas, no palabras aisladas. Construye un lockup reutilizable con lettering protagonista, contorno o volumen, recorridos o florituras y una corona equilibrada de motivos propios de la temática. Debe integrarse sobre el marco de la hoja y transmitir alegría o energía sin invadir el área funcional. Entre páginas conserva la estructura del lockup; ajusta texto, paleta y motivos temáticos, no su nivel de elaboración.
+
 ## Composición por pieza
+
+Solo se usa el nombre si se solicitó personalización. Nunca imprimir la palabra «agenda». Los porcentajes de blanco útil se refieren a interiores funcionales, no a guardas.
 
 ### Portada frontal profesional
 
@@ -47,34 +53,30 @@ La portada frontal no se resuelve como una fotografía con una etiqueta superpue
 - **Motivos:** distribuye elementos reconocibles en zona superior, media e inferior para guiar la mirada. Coronas, estrellas, corazones, notas u otros recursos deben compartir iluminación y acabado; evita el collage de stickers independientes.
 - **Emblema:** si existe un logo o emblema auténtico disponible, ubícalo en la zona superior con aire suficiente. No lo reconstruyas con tipografía genérica ni permitas que compita con el nombre.
 - **Integración:** la personalización puede superponerse parcialmente a la escena cuando conserve legibilidad y separación tonal. No uses por defecto una placa blanca, tarjeta redondeada o etiqueta genérica detrás del nombre.
-- **Texto adicional:** la referencia puede incluir palabras descriptivas, pero no añadas `Agenda`, año, eslogan ni frase salvo solicitud explícita.
+No incorporar año, frase o eslogan sin petición.
 - **Impresión:** fondo y atmósfera llegan al sangrado; rostro, nombre, emblema y detalles esenciales permanecen dentro del área segura. No dibujes guías de corte o sangrado en el arte final.
 
 Una portada falla aunque sea colorida si el nombre parece pegado después, el personaje flota, el fondo es una ampliación borrosa o el resultado depende de una placa genérica para ser legible.
 
 ### Portada posterior profesional
 
-La portada posterior exterior continúa el universo visual de la frontal, pero NO la duplica ni se confunde con el reverso interior. Funciona como cierre de la colección: conserva atmósfera, paleta, iluminación y motivos, reduce la competencia del personaje principal y organiza emblema y personalización con una jerarquía propia.
+La contraportada exterior continúa la escena sin copiarla ni espejarla. El emblema es protagonista. No confundirla con la guarda posterior.
 
 - **Continuidad:** reutiliza el mismo fondo o una variación coherente de la escena frontal, con dirección de luz, profundidad, textura y acabado compatibles. No cambies de estilo, paleta ni época visual.
-- **Jerarquía:** usa logo, emblema o símbolo temático como foco superior o central; coloca el nombre exacto como segundo foco en el tercio inferior. Ambos deben respirar y leerse sin depender de una caja genérica.
-- **Composición:** crea un recorrido vertical claro entre emblema, motivos y nombre. Mantén actividad visual arriba, centro y abajo, pero con menos protagonismo narrativo que la frontal.
+- **Jerarquía:** emblema superior o central. Omitir nombre por defecto; si lo piden, integrarlo en el tercio inferior.
+- **Composición:** crea un recorrido vertical claro entre emblema y motivos. Mantén actividad visual arriba, centro y abajo, pero con menos protagonismo narrativo que la frontal.
 - **Personajes:** por defecto no repitas el personaje principal a gran escala ni espejes la portada frontal. Puede aparecer una silueta, detalle, mascota o personaje secundario solo cuando refuerce la continuidad sin competir con el emblema.
-- **Nombre:** aplica el mismo sistema de lettering de la portada frontal —volumen, degradado, contorno, brillo o textura— y conserva texto y tildes exactos. No cambies de tipografía o tratamiento entre ambas cubiertas.
+- **Nombre:** solo si se pide, aplica el mismo sistema de lettering de la portada frontal —volumen, degradado, contorno, brillo o textura— y conserva texto y tildes exactos. No cambies de tipografía o tratamiento entre ambas cubiertas.
 - **Motivos:** distribuye recursos temáticos alrededor de los focos para equilibrar huecos y guiar la mirada. Deben compartir perspectiva, luz y acabado; evita llenar espacio con iconos desconectados.
 - **Información adicional:** no inventes redes sociales, códigos QR, créditos, marcas, precio, código de barras ni texto comercial. Añádelos solo cuando formen parte del pedido y reserva una zona funcional específica.
-- **Texto descriptivo:** no añadas `Agenda`, año o eslogan por imitación de la referencia; requieren solicitud explícita.
+No incorporar año, frase o eslogan sin petición.
 - **Impresión:** extiende la atmósfera hasta el sangrado y mantén nombre, emblema e información funcional dentro del área segura. No incorpores guías, bordes técnicos ni esquinas de corte en el arte.
 
 La portada posterior falla si es una copia espejada de la frontal, un fondo vacío con logo, una colección de stickers o una pieza de otra identidad visual.
 
-### Reverso frontal
+### Guardas interiores 03 y 04
 
-Usa nombre o emblema como foco, ilustración proporcionada y uno o dos módulos de objetivos. Añade marco o recorrido ornamental que conecte cabecera, imagen y pie. No dejes una tarjeta aislada flotando en blanco.
-
-### Reverso posterior
-
-Organiza recuerdos y reflexión con módulos ilustrados de formas complementarias. Integra personaje o emblema en un lateral o intersección de módulos. Mantén ritmo visual de arriba a abajo.
+Transición decorativa hacia las páginas funcionales, con 60–75 % de intensidad visual, no de opacidad. Usa patrones, ilustraciones secundarias y ornamentos sin nombre, títulos ni módulos de escritura. Varía la segunda guarda salvo que el pedido o la referencia aprobada indique repetirla.
 
 ### Datos importantes
 
@@ -83,6 +85,12 @@ Organiza recuerdos y reflexión con módulos ilustrados de formas complementaria
 - Marca de agua tenue detrás del bloque central sin afectar escritura.
 - Marco lateral o perimetral y pie decorativo coordinado.
 - Todos los valores quedan vacíos salvo petición expresa.
+- Conserva como estructura base: fondo blanco; lockup ilustrado superior; marco perimetral fino con esquinas y acentos laterales; doce filas en dos columnas de módulos emparejados `etiqueta + espacio de escritura`; marca de agua central detrás de los módulos; y pie ornamental coordinado.
+- Adapta paleta, lettering, iconos, motivos, personaje y acabado a la temática, pero no reemplaces esta organización por una cubierta ilustrada, un marco saturado o tarjetas flotantes sin continuidad.
+- Trátala como hoja interior impresa de escritura: conserva aproximadamente 75–90 % de superficie blanca o casi blanca para reducir consumo de tinta.
+- Concentra el color en título, iconos, contornos, marco y remates; evita fondos de color completo o rellenos saturados detrás de los campos.
+- El bajo consumo no autoriza una plantilla plana: la temática debe reconocerse por el marco ilustrado, la marca de agua a color y los componentes coordinados.
+- Evita iconografía corporativa genérica cuando la temática permita una alternativa clara: conserva el significado funcional, pero adapta contornos, destellos, gemas, notas u otros rasgos del sistema visual.
 
 ### Calendarios
 
@@ -92,7 +100,11 @@ Organiza recuerdos y reflexión con módulos ilustrados de formas complementaria
 - Añade marco, esquinas y pie temático; la matriz de fechas sigue siendo determinista.
 - La decoración no puede reducir números por debajo de legibilidad de impresión.
 
-### Actividades importantes
+### Notas importantes (09)
+
+Hoja independiente sobre blanco puro con líneas suaves, título temático y marca de agua de 4–8 %. No sustituye el recuadro de notas de la cuadrícula.
+
+### Actividades importantes (opcional)
 
 - Cabecera ilustrada, objetivos o prioridades en tarjetas tematizadas y tabla con iconos o badges discretos.
 - Usa separadores y jerarquía de color; conserva altura suficiente para escritura manual.
@@ -101,14 +113,14 @@ Organiza recuerdos y reflexión con módulos ilustrados de formas complementaria
 ### Cuadrícula
 
 - Cabecera gráfica con lettering o emblema y personaje integrado.
-- Marca de agua central temática de 4–8 % como punto de partida.
+- Marca de agua central temática de 11–14 % (11,5 % inicial).
 - Marco lateral, acentos de esquina y pie ilustrado coordinado.
-- Incluye un bloque inferior de notas solo cuando se solicite o el formato base lo contemple.
-- No añadas títulos funcionales, eslóganes ni campos `Tema/Fecha` por defecto.
+- Marco redondeado, cintas laterales, encabezado logo/emblema/nombre y pie con Notas importantes, tres renglones y remate. En A4 base, 34 × 39 cuadros de 5 mm.
+- No añadas en cabecera títulos funcionales, eslóganes ni campos `Tema/Fecha` por defecto.
 
 ### Etiquetas
 
-Usa composición propia a sangre visual, contraste alto, nombre protagonista y motivos reconocibles. No reduzcas una portada A4 ni heredes la austeridad de los interiores.
+Recompón cada formato: principal con personajes y emblema, secundaria más limpia y lateral opcional tipo banner. Nombre solo si corresponde. No deformes ni reduzcas una portada A4.
 
 ## Fallos que obligan a rehacer
 

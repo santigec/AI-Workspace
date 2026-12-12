@@ -3,6 +3,7 @@ import argparse
 import calendar
 import copy
 import json
+from datetime import date
 from pathlib import Path
 from jsonschema import Draft202012Validator
 
@@ -28,6 +29,18 @@ def calendar_data(year, week_starts_on="monday"):
             "week_starts_on": week_starts_on, "day_labels": DAYS[first:] + DAYS[:first],
             "months": months, "holidays": []}
 
+def grid_cells(dimensions, step, margin):
+    """Mirror cuadricula.py geometry without requiring rendering dependencies."""
+    width, height = dimensions["width_mm"], dimensions["height_mm"]
+    scale = min(width / 210, height / 297)
+    left = max(20 * scale, margin or 0)
+    cells = [int((width - left - 20 * scale + .00001) / step),
+             int((height - 102 * scale + .00001) / step)]
+    if min(cells) < 2:
+        raise ValueError("Grid does not fit the page, margin and step")
+    return cells
+
+
 def build_plan(order, root=ROOT):
     root = Path(root)
     schema = json.loads((root / "tribe/schemas/agenda-order.schema.json").read_text(encoding="utf-8"))
@@ -36,14 +49,30 @@ def build_plan(order, root=ROOT):
               for e in Draft202012Validator(schema).iter_errors(order)]
     if errors:
         raise ValueError("\n".join(errors))
-    years = order["calendar_years"]
+    years = order.get("calendar_years")
+    if years is None:
+        day = date.fromisoformat(order["order_id"][6:16])
+        first = day.year + int(day.month == 12)
+        years = [first, first + 1]
     if years[1] != years[0] + 1:
         raise ValueError("Calendar years must be consecutive and ascending")
     specs = json.loads((root / "tribe/knowledge/agenda-specs.json").read_text(encoding="utf-8"))
-    plan = []
-    for component in specs["components"]:
-        piece = copy.deepcopy(component)
-        dimensions = copy.deepcopy(specs["profiles"][piece["profile"]])
+    plan = specs["components"]
+    optional = specs["optional_components"]
+    if "side_label_height_mm" in order:
+        side = optional["side_label"]
+        side["profile"] = f"side_label_{order['side_label_height_mm']}"
+        plan.append(side)
+    if order.get("include_activities"):
+        plan.append(optional["important_activities"])
+    page = order["page"]
+    interiors = order["interiors"]
+    for piece in plan:
+        if piece["profile"] == "a4_portrait":
+            piece["profile"] = page["size"].lower() + "_portrait"
+            dimensions = {key: page[key] for key in ("width_mm", "height_mm")}
+        else:
+            dimensions = copy.deepcopy(specs["profiles"][piece["profile"]])
         piece["dimensions_mm"] = dimensions
         if piece["id"] in {"calendar_current", "calendar_next"}:
             year = years[0 if piece["id"] == "calendar_current" else 1]
@@ -56,16 +85,19 @@ def build_plan(order, root=ROOT):
             piece["themed_header_footer"] = order["interiors"]["themed_header_footer"]
             piece["full_color_background"] = False
         if piece["id"] == "grid_page":
-            piece["watermark_opacity"] = order["interiors"]["watermark_opacity"]
-            piece["grid_mm"] = order["interiors"]["grid_mm"]
-        if piece["id"] == "important_activities":
-            piece["line_spacing_mm"] = order["interiors"]["line_spacing_mm"]
+            piece["watermark_opacity"] = interiors.get("watermark_opacity", piece["watermark_opacity"])
+            piece["grid_mm"] = interiors.get("grid_mm", piece["grid_mm"])
+            piece["grid_cells"] = grid_cells(dimensions, piece["grid_mm"], order["print"]["binding_margin_mm"])
+        if "watermark_opacity" in piece:
+            piece["watermark_opacity"] = interiors.get("watermark_opacities", {}).get(
+                str(piece["number"]), piece["watermark_opacity"])
+        if piece.get("ruling") == "lined":
+            piece["line_spacing_mm"] = interiors["line_spacing_mm"]
         ppi = order["print"]["resolution_ppi"]
         piece["target_pixels"] = (
             {"width": round(dimensions["width_mm"] / 25.4 * ppi),
              "height": round(dimensions["height_mm"] / 25.4 * ppi)} if ppi else None)
         piece["suggested_files"] = [f"{piece['id']}.{ext}" for ext in order["print"]["requested_formats"]]
-        plan.append(piece)
     return {
         "order_id": order["order_id"], "workflow": "agenda-design",
         "status": "PLAN_ONLY", "production_ready": False,
@@ -77,13 +109,44 @@ def build_plan(order, root=ROOT):
                      "Binding margins, bleed and final visual/print QA require actual artifacts and job specifications."]
     }
 
+def production_card(order, plan):
+    """Map resolved order values to the rendering scripts without client assets."""
+    pieces = {p["number"]: p for p in plan["artifacts"] if "number" in p}
+    card = {
+        "nombre": plan["personalization"]["name"] or "",
+        "tema": plan["theme"]["description"],
+        "anios": plan["calendar_years"],
+        "inicio": 0 if order["week_starts_on"] == "monday" else 6,
+        "mm": [order["page"][axis] for axis in ("width_mm", "height_mm")],
+        "paso": pieces[8]["grid_mm"],
+        "interlineado_mm": pieces[9]["line_spacing_mm"],
+        "campos": pieces[5]["fields"],
+        "opacidad": {str(i): pieces[i]["watermark_opacity"] for i in range(5, 10)},
+        "paleta": ["7945A2", "DCCEEB", "373143"],
+        "recursos": {}, "versiones": {},
+    }
+    if order["print"]["binding_margin_mm"] is not None:
+        card["margen"] = order["print"]["binding_margin_mm"]
+    return card
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("order", type=Path)
     parser.add_argument("--out", type=Path, help="Write JSON plan; never artwork")
+    parser.add_argument("--ficha", type=Path, help="Create a new ficha.json; never overwrite a project")
     args = parser.parse_args()
     try:
-        plan = build_plan(json.loads(args.order.read_text(encoding="utf-8")))
+        order = json.loads(args.order.read_text(encoding="utf-8"))
+        plan = build_plan(order)
+        if args.out and args.out.resolve() == args.order.resolve():
+            raise ValueError("Keep the order separate from the plan")
+        if args.ficha:
+            if args.out and args.out.resolve() == args.ficha.resolve():
+                raise ValueError("Keep the production card separate from the plan")
+            args.ficha.parent.mkdir(parents=True, exist_ok=True)
+            with args.ficha.open("x", encoding="utf-8") as output:
+                json.dump(production_card(order, plan), output, ensure_ascii=False, indent=2)
     except (OSError, ValueError, KeyError) as exc:
         print(f"INVALID: {exc}")
         return 1

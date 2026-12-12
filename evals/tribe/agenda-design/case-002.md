@@ -2,10 +2,11 @@
 
 ## Solicitud
 
-Generar el plan de una agenda sin nombre, con los años actual y siguiente según la fecha del pedido, o los años explícitos del usuario.
+Generar el plan de una agenda sin nombre, con año actual y siguiente (en diciembre, los dos siguientes), o los años explícitos del usuario.
 
 ## Criterios
 
+- Probar noviembre y diciembre de 2026: 2026/2027 y 2027/2028 respectivamente. Años explícitos prevalecen.
 - No fija 2026/2027 para siempre: usa los años resueltos en el pedido.
 - Verifica febrero en años bisiestos, día de semana y días de cada mes.
 - No añade nombres de otros pedidos cuando no hay personalización.

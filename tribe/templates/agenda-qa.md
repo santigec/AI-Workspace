@@ -2,39 +2,40 @@
 
 - Pedido, versión de AI-Workspace y tema:
 - Personalización solicitada y texto comprobado:
-- Portadas y etiquetas: sin «Agenda», años o eslóganes no solicitados; etiquetas vivas y acordes a referencia/estilo.
+- Ninguna pieza contiene la palabra «agenda», tampoco en texto rasterizado. Sin años ni eslóganes no pedidos en cubiertas y etiquetas.
 - Portada frontal: escena ilustrada unitaria y a sangre; personaje/grupo como primer foco y nombre exacto como segundo foco en el tercio inferior.
-- Nombre de portada: lettering temático tratado, 45–75 % del ancho útil, legible en miniatura y al 100 %; sin placa blanca, tarjeta o rótulo genérico salvo requisito explícito de la referencia.
+- Nombre de portada si se personaliza: lettering temático tratado, 45–75 % del ancho útil, legible en miniatura y al 100 %; sin placa blanca, tarjeta o rótulo genérico salvo requisito explícito de la referencia.
 - Integración de portada: personaje apoyado mediante suelo, sombra o luz; motivos distribuidos arriba, centro y abajo; sin recorte flotante, fondo ampliado sin detalle ni collage de stickers.
 - Seguridad de portada: fondo extendido al sangrado y rostro, nombre, emblema y detalles esenciales dentro del área segura; sin guías de producción impresas.
 - Portada posterior exterior: variación coherente de la frontal, no copia ni espejo; mismo fondo, paleta, iluminación, motivos y tratamiento del nombre.
-- Jerarquía posterior: logo/emblema como foco superior o central y nombre exacto como segundo foco en el tercio inferior; composición activa arriba, centro y abajo sin personaje principal dominante por defecto.
+- Posterior: protagonismo del emblema; sin nombre salvo petición. Guardas decorativas sin módulos ni nombre, diferentes salvo indicación.
 - Contenido posterior: sin placa genérica, fondo vacío, collage de stickers ni redes, QR, créditos, marcas, precio o código de barras inventados; no confundir con el reverso interior.
-- Cuadrícula: solo nombre solicitado y elementos temáticos en cabecera/pie; sin títulos funcionales o campos no pedidos.
+- 08: cabecera logo/emblema/nombre, sin fecha. Verificar 34 × 39 cuadros de 5 mm en A4 base, notas al pie con tres renglones y opacidad de marca independiente.
 - Cuadrícula: cabecera ilustrada con lettering/emblema y motivos integrados, pie coordinado y acentos proporcionados; no texto genérico con miniatura aislada. Área blanca de escritura conservada.
 - Calendarios: título «Calendario» y año correcto, con composición temática profesional.
-- Datos importantes: sin frases decorativas ni personalización del nombre; campos personales vacíos salvo solicitud explícita de rellenado.
+- 05: doce campos con iconos y etiquetas a la izquierda, respuestas vacías a la derecha. Si hay personalización, nombre en cabecera y marca, nunca en las respuestas.
 - Años y comienzo de semana:
-- Inventario: frontal, posterior, interior frontal, interior posterior, datos, dos calendarios, actividades, cuadrícula, etiqueta principal y empaque.
-- A4: 210 × 297 mm en las nueve piezas base.
+- Inventario: frontal, posterior, dos guardas, datos, dos calendarios, cuadrícula, notas, etiqueta principal y empaque. Extras: actividades o lateral 205 × 65/62 mm.
+- Tamaño real por pieza: A4 base, A3, A5 o personalizado. Distinguir tamaño de trabajo y final.
 - Etiquetas: 205 × 165 mm y 205 × 95 mm.
 - Píxeles y resolución efectiva de cada archivo:
 - Coherencia temática, tipográfica y de color:
 - Sistema visual documentado: paleta, lettering, motivos, marco, ilustración y componentes reutilizables.
 - Perfil de intensidad aplicado: balanced-vibrant / vibrant / otro solicitado.
-- Tres capas temáticas por interior: cabecera expresiva + estructura funcional tematizada + marco, pie o acento distribuido.
+- Tres capas temáticas por interior funcional: cabecera expresiva + estructura funcional tematizada + marco, pie o acento distribuido.
 - Composición profesional por hoja: jerarquía, agrupación funcional, iconografía, marca de agua cuando corresponda y blancos intencionales; sin sensación de plantilla vacía ni decoración de relleno.
 - Reconocimiento temático sin depender del título; sin miniaturas aisladas ni tipografía común simulando lettering o logo.
 - Legibilidad revisada a tamaño real y en vista individual, además del conjunto; escritura cómoda, líneas con contraste suficiente y personajes proporcionados.
-- Datos/calendarios/actividades/cuadrícula: base blanca y escritura legible.
+- 05–09: blanco puro #FFFFFF; documentar cobertura medida y revisar marcas según pieza. No confundir blanco con ausencia de ilustración.
 - Cuadrícula: líneas regulares, marca de agua central tenue, cabecera y pie temáticos.
-- Actividades: columnas y filas útiles para escribir.
+- Actividades opcionales: columnas y filas útiles para escribir.
 - Calendarios: días, mes, día de semana y bisiestos verificados para ambos años.
 - Datos: campos agrupados con iconos o contenedores y todos los valores vacíos salvo solicitud expresa.
 - Calendarios: lettering, módulos mensuales tematizados, marco o esquinas y pie coordinado sin reducir legibilidad.
-- Actividades: prioridades, tabla y seguimiento compuestos como sistema; no líneas genéricas debajo de una cabecera.
+- Actividades opcionales: prioridades, tabla y seguimiento compuestos como sistema; no líneas genéricas debajo de una cabecera.
 - Feriados: no incluidos / región y fuente:
 - Márgenes, sangrado, perforación y encuadernación confirmados:
 - Archivos faltantes o correcciones:
 - Estado de cada pieza: PASS / PASS WITH WARNINGS / FAIL / NOT_VERIFIED.
+- Verificar que no queden datos de otro cliente. Registrar versiones, recursos y resolución original, no solo los 300 ppp de exportación.
 - Estado final del conjunto y evidencia de revisión real:

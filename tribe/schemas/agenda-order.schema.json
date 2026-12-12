@@ -7,7 +7,6 @@
     "product_id",
     "theme",
     "personalization",
-    "calendar_years",
     "week_starts_on",
     "page",
     "print",
@@ -26,7 +25,12 @@
       "const": "agenda-design"
     },
     "product_id": {
-      "const": "agenda_a4"
+      "enum": [
+        "agenda_a4",
+        "agenda_a3",
+        "agenda_a5",
+        "agenda_custom"
+      ]
     },
     "theme": {
       "type": "object",
@@ -122,16 +126,23 @@
       "additionalProperties": false,
       "properties": {
         "size": {
-          "const": "A4"
+          "enum": [
+            "A4",
+            "A3",
+            "A5",
+            "custom"
+          ]
         },
         "orientation": {
           "const": "portrait"
         },
         "width_mm": {
-          "const": 210
+          "type": "number",
+          "exclusiveMinimum": 0
         },
         "height_mm": {
-          "const": 297
+          "type": "number",
+          "exclusiveMinimum": 0
         }
       }
     },
@@ -196,10 +207,8 @@
       "required": [
         "background",
         "full_color_background",
-        "grid_mm",
         "line_spacing_mm",
         "central_thematic_watermark",
-        "watermark_opacity",
         "themed_header_footer"
       ],
       "additionalProperties": false,
@@ -212,27 +221,145 @@
         },
         "grid_mm": {
           "type": "number",
-          "exclusiveMinimum": 0
+          "minimum": 1,
+          "default": 5
         },
         "line_spacing_mm": {
           "type": "number",
-          "exclusiveMinimum": 0
+          "minimum": 1
         },
         "central_thematic_watermark": {
           "const": true
         },
         "watermark_opacity": {
+          "description": "Valor de cuadrícula heredado; se prioriza watermark_opacities.8.",
           "type": "number",
-          "exclusiveMinimum": 0,
-          "maximum": 0.08
+          "minimum": 0,
+          "maximum": 0.14
         },
         "themed_header_footer": {
           "const": true
+        },
+        "watermark_opacities": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "5": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.1
+            },
+            "6": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.06
+            },
+            "7": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.06
+            },
+            "8": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.14
+            },
+            "9": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.08
+            }
+          }
         }
       }
+    },
+    "side_label_height_mm": {
+      "enum": [
+        62,
+        65
+      ]
+    },
+    "include_activities": {
+      "type": "boolean"
     }
   },
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Pedido de agenda temática A4",
-  "description": "Planificación de piezas, no aprobación de producción."
+  "title": "Pedido de agenda temática",
+  "description": "Planificación de piezas, no aprobación de producción.",
+  "oneOf": [
+    {
+      "properties": {
+        "product_id": {
+          "const": "agenda_a4"
+        },
+        "page": {
+          "properties": {
+            "size": {
+              "const": "A4"
+            },
+            "width_mm": {
+              "const": 210
+            },
+            "height_mm": {
+              "const": 297
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "product_id": {
+          "const": "agenda_a3"
+        },
+        "page": {
+          "properties": {
+            "size": {
+              "const": "A3"
+            },
+            "width_mm": {
+              "const": 297
+            },
+            "height_mm": {
+              "const": 420
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "product_id": {
+          "const": "agenda_a5"
+        },
+        "page": {
+          "properties": {
+            "size": {
+              "const": "A5"
+            },
+            "width_mm": {
+              "const": 148
+            },
+            "height_mm": {
+              "const": 210
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "product_id": {
+          "const": "agenda_custom"
+        },
+        "page": {
+          "properties": {
+            "size": {
+              "const": "custom"
+            }
+          }
+        }
+      }
+    }
+  ]
 }

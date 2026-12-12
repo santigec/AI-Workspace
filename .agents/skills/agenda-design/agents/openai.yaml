@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agenda Design"
+  short_description: "Agendas personalizadas y papelería de TRIBE SPORT"
+  default_prompt: "Usa $agenda-design para crear una agenda personalizada a partir de mi referencia."
+policy:
+  allow_implicit_invocation: true

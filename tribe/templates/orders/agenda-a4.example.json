@@ -35,9 +35,9 @@
     "background": "white",
     "full_color_background": false,
     "grid_mm": 5,
-    "line_spacing_mm": 7,
+    "line_spacing_mm": 8,
     "central_thematic_watermark": true,
-    "watermark_opacity": 0.06,
+    "watermark_opacities": {"5": 0.085, "6": 0.045, "7": 0.045, "8": 0.115, "9": 0.06},
     "themed_header_footer": true
   }
 }

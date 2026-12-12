@@ -1,25 +1,22 @@
-# Diseño de agenda
+# Agenda Design — flujo de TRIBE SPORT
 
-## Entrada y planificación
+## Elegir el alcance
 
-Usa agenda-design con tema, referencias opcionales, textos exactos si se personaliza y dos años consecutivos. Si no hay años, resuelve actual/siguiente con la fecha del usuario antes de construir la orden.
-Consulta [especificaciones](../../tribe/knowledge/agenda-specs.json) y [schema](../../tribe/schemas/agenda-order.schema.json). A4 vertical por defecto; dos etiquetas con tamaños propios.
-product-specs recopila impresión, encuadernación y medidas pendientes. El plan base son nueve modelos A4 y dos etiquetas; confirma copias o páginas adicionales.
+En una prueba, presentar una pieza y esperar confirmación. Si se pide una pieza suelta, no producir las demás. Ante «continuemos», recuperar la ficha y la última versión aceptada. En colección completa producir 01–11, más lo solicitado. Las propuestas incluyen una opción fiel y otra creativa. No confundir silencio con aprobación de impresión.
 
-## Dirección y arte
+## Preparar la colección
 
-image-analysis inspecciona las referencias si existen. professional-writing revisa nombres, instrucciones y campos.
-image-generation crea ilustraciones, lettering, marcos, iconos, motivos y bandas decorativas; image-editing adapta originales cuando corresponde. Mantén tipografía e identidad temática. Antes de producir páginas, define paleta, lettering, motivos, marco, ilustración y componentes reutilizables según [interiores vibrantes](../../tribe/skills/agenda-design/references/vibrant-interiors.md). No pidas al modelo de imágenes que invente la matriz de fechas.
+1. Aplicar product-specs y [especificaciones](../../tribe/knowledge/agenda-specs.json). Para iniciar desde un [pedido](../../tribe/schemas/agenda-order.schema.json), ejecutar desde el repositorio, con rutas de un pedido nuevo:
 
-## Maquetación
+   ~~~powershell
+   python scripts/build_agenda_plan.py design-runs/pedido/orden.json --out design-runs/pedido/plan.json --ficha design-runs/pedido/ficha.json
+   ~~~
 
-Usa herramientas disponibles para componer texto, tablas, líneas y cuadrícula regulares, y datos de calendario calculados.
-El planificador scripts/build_agenda_plan.py exporta un plan y datos; no sustituye arte final.
-Portadas exteriores pueden usar fondo temático. Reversos interiores, datos, calendarios, actividades y cuadrícula conservan base mayormente blanca, pero cada pieza debe tener cabecera expresiva, estructura funcional tematizada y marco, pie o acento visible. Usa personajes o emblemas como ilustración integrada o marca de agua, no como miniaturas sueltas. Cuadrícula con marca de agua central, cabecera y pie temáticos.
-Cada etiqueta se recompone a su propio formato sin estirar A4.
+   El plan no es arte. Usar la fecha de Ecuador en el identificador: en diciembre los dos años siguientes; si se indican dos consecutivos, respetarlos. La ficha nueva recibe valores resueltos sin reutilizar recursos. No ejecutar nuevo después de --ficha. Para iniciar sin orden o reanudar una colección, seguir la [guía de producción](../../tribe/skills/agenda-design/references/produccion.md). Nunca reinicializar una ficha existente.
+2. Aplicar image-analysis y professional-writing a las referencias y textos. Registrar en la ficha paleta real, tratamiento de letras, motivos, acabados y recursos de portada. Reemplazar la paleta de ejemplo. Guardar en versiones por pieza la ruta, cambios, partes conservadas y aprobación. Para otro cliente, usar carpeta nueva y verificar los textos dentro de cada recurso.
+3. Usar image-generation o image-editing para ilustraciones, lettering, guardas, cubiertas, recursos transparentes y etiquetas. Respetar [interiores vibrantes](../../tribe/skills/agenda-design/references/vibrant-interiors.md). Las guardas son decorativas. Las páginas 05–09 usan blanco puro, con tres capas temáticas sin perder escritura.
+4. Ejecutar el motor desde la carpeta de la ficha para 05–09. Revisar interlineado_mm, margen, inicio de semana, opacidad, años y dimensiones antes de renderizar. Para 01–04 y 10–12 ajustar el arte ya compuesto al tamaño propio de cada pieza. Pedir la lateral mediante side_label_height_mm (62 o 65). Con include_activities, componer aparte la tabla Fecha / Actividad / Prioridad / Estado / Notas: no reemplaza a 09 ni la genera el motor de interiores.
 
-## QA y entrega
+## Verificar y entregar
 
-resize-to-print comprueba formatos y resolución sin deformar. print-ready-qa revisa archivos reales con [checklist](../../tribe/templates/agenda-qa.md), primero cada página al 100 % y luego la vista conjunta. Una página genérica, vacía o decorada solo en la cabecera falla aunque sus medidas sean correctas.
-El calendario exige revisión de fechas, no solo visual. Entrega un archivo por modelo, previsualización e inventario; PDF con medidas reales si se genera, PNG cuando sea solicitado.
-No declarar PRINT_READY con fechas o páginas pendientes. Un plan de piezas no es una agenda generada.
+Aplicar resize-to-print y print-ready-qa con el [control por pieza](../../tribe/templates/agenda-qa.md). Revisar la imagen y el PDF al 100 % antes de la vista conjunta. Comprobar fechas, márgenes, contraste y textos rasterizados además de las verificaciones automáticas. Un recurso de sustitución o un calendario sin acabado temático solo sirve de borrador. Entregar modelos individuales y, para conjuntos, vista conjunta e inventario. Mantener ficha y recursos fuera del paquete imprimible y de Git.

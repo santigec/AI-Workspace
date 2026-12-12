@@ -1,10 +1,10 @@
 ---
 name: agenda-design
-description: "Trigger: agenda, planner, interiores de agenda. Genera conjuntos A4 temáticos, vibrantes, funcionales y listos para revisión de impresión."
+description: "Trigger: agenda, planner, interiores de agenda. Agenda Design de TRIBE SPORT: crea, continúa o replica portadas, guardas, datos, calendarios, cuadrículas, notas y etiquetas."
 license: Apache-2.0
 metadata:
   author: santigec
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 ## Activation Contract
@@ -14,10 +14,10 @@ Activa este skill para crear o adaptar agendas, planners, calendarios, hojas de 
 ## Hard Rules
 
 - Lee primero [el skill de dominio](../../../tribe/skills/agenda-design/SKILL.md) y todas sus referencias obligatorias.
-- Genera el conjunto completo solicitado; no sustituyas arte final por un brief.
+- En pruebas, entrega una pieza y espera aprobación. Genera el conjunto sin pausas solo si se solicita completo y no hay revisión por etapas.
 - Calcula calendarios con código. Nunca uses fechas dibujadas por un modelo generativo.
-- Conserva el nombre exacto y no rellenes la hoja de datos salvo petición expresa.
-- Trata “bajo consumo” como fondo mayormente blanco, NO como minimalismo vacío.
+- Conserva el nombre exacto y deja las respuestas vacías aunque uses el nombre en cabecera y marca de agua. Nunca imprimas la palabra «agenda».
+- Trata “bajo consumo” como fondo blanco puro en las hojas funcionales, NO como minimalismo vacío.
 
 ## Decision Gates
 
