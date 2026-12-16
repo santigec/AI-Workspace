@@ -168,6 +168,14 @@
       "sessions": 0,
       "memories": 6,
       "prompts": 2
+    },
+    {
+      "id": "ec7ce7f9",
+      "created_by": "Santigec",
+      "created_at": "2026-12-16T14:05:58Z",
+      "sessions": 7,
+      "memories": 279,
+      "prompts": 81
     }
   ]
 }
