@@ -7,8 +7,10 @@ Resultado: DRAFT / REQUIERE_CORRECCIÓN / PRINT_READY
 - [ ] Lienzo vertical de 150 × 200 mm; proporción 3:4 sin deformación.
 - [ ] Archivo plano único; sin mockup, perspectiva, caras separadas ni troquel inventado.
 - [ ] Fondo temático continuo, sin cortes involuntarios.
-- [ ] TODO el motivo central y sus efectos dentro de y = 50–80 mm; altura máxima 30 mm (variante explícita: y = 40–80 mm, máximo 40 mm).
-- [ ] Columna central con 50 mm superiores y 120 mm inferiores de solo fondo discreto; variante explícita nunca menos de 40 mm superiores.
+- [ ] Si hay frase central, incluso en lettering, comprobar en el archivo final la caja conjunta de todas las líneas, acentos, adornos, efectos y soporte: y = 70–85 mm desde arriba, centro objetivo y = 77,5 mm, altura máxima 15 mm. Registrar y mínima: ____ mm y máxima: ____ mm. Rechazar si empieza antes de 70 mm o termina después de 85 mm, sin redondear a favor.
+- [ ] Si el motivo central es nombre, lettering sin frase o logotipo principal con soporte: caja completa dentro de y = 40–70 mm, centro objetivo y = 55 mm y altura máxima 30 mm.
+- [ ] Si el motivo central es un personaje u otro motivo: caja completa dentro de y = 50–80 mm y altura máxima 30 mm (variante explícita: y = 40–80 mm, máximo 40 mm).
+- [ ] Columna central con reservas correctas de solo fondo discreto: frase central, 70 mm superiores y 115 mm inferiores; nombre, lettering sin frase o logotipo principal, 40 mm superiores y 130 mm inferiores; personajes u otros motivos, 50 mm superiores y 120 mm inferiores. Nunca menos de 40 mm superiores.
 - [ ] Caja delimitadora real del motivo comprobada, no solo su anclaje: ____________________.
 - [ ] Artes temáticas en inferior izquierda e inferior derecha.
 - [ ] Muchos motivos pequeños: pilas verticales compactas con rostros derechos, sin girar 90° ni filas horizontales largas; pocos pueden quedar horizontales si caben. Sin umbral numérico inventado.

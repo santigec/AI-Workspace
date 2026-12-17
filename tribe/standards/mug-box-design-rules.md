@@ -1,6 +1,6 @@
 # Composición de cajas de taza
 
-Especificación inicial del 2026-10-19, corregida por el usuario el 2026-10-21 y el 2026-11-13 (skill 0.2.3). Lienzo vertical de 150 × 200 mm, con fondo temático continuo y sin marco decorativo. Estas medidas describen el arte; no certifican el tamaño de una caja montada ni sus pliegues.
+Especificación inicial del 2026-10-19, corregida por el usuario el 2026-10-21, el 2026-11-13, el 2026-12-11 y el 2026-12-17 (skill 0.2.6). Lienzo vertical de 150 × 200 mm, con fondo temático continuo y sin marco decorativo. Estas medidas describen el arte; no certifican el tamaño de una caja montada ni sus pliegues.
 
 ## Mapa de composición
 
@@ -8,20 +8,23 @@ Origen de coordenadas de maquetación: esquina superior izquierda, x hacia la de
 
 | Zona | Contenido |
 |---|---|
-| Centro superior, y = 0–50 mm | Solo fondo temático discreto; sin motivo central, texto, logo ni personaje |
-| Banda central, y = 50–80 mm | TODO el motivo central dentro de esta caja: altura máxima 30 mm |
+| Centro superior, y = 0–40 mm | Solo fondo temático discreto; sin motivo central, texto, logo ni personaje |
+| Reserva adicional, y = 40–50 mm | Solo admite nombre, lettering sin frase o logotipo principal central con su soporte; para otros motivos permanece como fondo discreto |
+| Frase central, y = 70–85 mm | Caja completa del saludo o frase, centro objetivo y = 77,5 mm; altura máxima 15 mm; solo fondo discreto en los 70 mm superiores |
+| Banda de lettering sin frase o logotipo, y = 40–70 mm | Nombre, lettering sin frase o logotipo principal con soporte centrado en y = 55 mm; caja completa y altura máxima 30 mm |
+| Banda de otros motivos, y = 50–80 mm | Todo personaje u otro motivo central dentro de esta caja; altura máxima 30 mm |
 | Inferior izquierda | Arte secundario de la temática con fondo integrado |
 | Inferior derecha | Arte secundario de la temática con fondo integrado |
-| Centro inferior, y = 80–200 mm | Reserva de 120 mm sin texto, personajes, logos ni adornos protagonistas; solo fondo discreto |
+| Centro inferior | Desde y = 85 mm para frases (115 mm), desde y = 70 mm para nombre, lettering sin frase o logotipo principal (130 mm) o desde y = 80 mm para personajes u otros motivos (120 mm); sin texto, personajes, logos ni adornos protagonistas |
 | Perímetro completo | Fondo continuo hasta el límite; sin borde, marco, filete ni esquinas ornamentales |
 
-La columna central propuesta para borrador es **x = 45–105 mm**, ancho 60 mm; su ancho requiere confirmación de plantilla física. Las alturas sí son obligatorias: 50 mm libres arriba + 30 mm de motivo + 120 mm libres abajo = 200 mm. Los motivos laterales permanecen permitidos fuera de la columna central; no convertir las reservas en franjas vacías a todo lo ancho.
+La columna central propuesta para borrador es **x = 45–105 mm**, ancho 60 mm; su ancho requiere confirmación de plantilla física. Las alturas sí son obligatorias según el tipo de motivo: frase central, 70 mm arriba + 15 mm de banda + 115 mm abajo = 200 mm; nombre, lettering sin frase o logotipo principal, 40 mm libres arriba + 30 mm de motivo + 130 mm libres abajo = 200 mm; personajes u otros motivos, 50 mm arriba + 30 mm de motivo + 120 mm abajo = 200 mm. Los motivos laterales permanecen permitidos fuera de la columna central; no convertir las reservas en franjas vacías a todo lo ancho.
 
-Solo una variante explícita permite **40 mm libres arriba**, banda **y = 40–80 mm**, altura máxima **40 mm**. Nunca menos de 40 mm superiores; el valor predeterminado conserva 50 mm. No reducir la reserva inferior para agrandar el motivo.
+La frase central siempre tiene prioridad sobre las demás categorías, incluso en lettering o con soporte. La caja de todas sus líneas, acentos, sombras y adornos incluidos, debe cumplir 70 mm ≤ y mínima ≤ y máxima ≤ 85 mm desde arriba. El nombre, lettering sin frase o logotipo principal con soporte usa de forma predeterminada **40 mm libres arriba**, banda **y = 40–70 mm**, centro **y = 55 mm** y altura máxima **30 mm**. Para personajes u otros motivos, solo una variante explícita permite 40 mm libres arriba, banda y = 40–80 mm y altura máxima 40 mm. Nunca menos de 40 mm superiores. No reducir la reserva inferior para agrandar el motivo.
 
-La caja delimitadora COMPLETA del motivo central incluye lettering, emblema, personaje, cabello y efectos protagonistas. Su borde inferior no debe superar y = 80 mm y su borde superior no debe subir de y = 50 mm (40 mm solo en variante explícita). No basta con situar su centro o línea base a 80 mm. Fondo discreto significa textura/humo difuminado sin figura reconocible, texto ni ornamento protagonista; el humo fuerte adherido al motivo cuenta como parte de este.
+La caja delimitadora COMPLETA del motivo central incluye soporte, lettering, emblema, personaje, cabello y efectos protagonistas. Para nombre, lettering sin frase o logotipo principal con soporte, sus bordes deben quedar dentro de y = 40–70 mm y su centro objetivo es y = 55 mm. Para personajes u otros motivos, sus bordes deben quedar dentro de y = 50–80 mm (y = 40–80 mm solo en variante explícita). No basta con situar el centro o la línea base dentro de la banda. Fondo discreto significa textura/humo difuminado sin figura reconocible, texto ni ornamento protagonista; el humo fuerte adherido al motivo cuenta como parte de este.
 
-Registrar x, y, ancho y alto en mm de ambas reservas y del motivo central. Para el borrador predeterminado: superior (45, 0, 60, 50), motivo dentro de (45, 50, 60, 30), inferior (45, 80, 60, 120). Estas anchuras son propuestas hasta contrastarlas con la plantilla física. No imprimir sus guías en el arte.
+Registrar x, y, ancho y alto en mm de ambas reservas y del motivo central. Para frase central: superior (45, 0, 60, 70), motivo dentro de (45, 70, 60, 15), inferior (45, 85, 60, 115). Para nombre, lettering sin frase o logotipo principal: superior (45, 0, 60, 40), motivo dentro de (45, 40, 60, 30), inferior (45, 70, 60, 130). Para personajes u otros motivos: superior (45, 0, 60, 50), motivo dentro de (45, 50, 60, 30), inferior (45, 80, 60, 120). Estas anchuras son propuestas hasta contrastarlas con la plantilla física. No imprimir sus guías en el arte.
 
 ## Grupos laterales compactos (0.2.1)
 
