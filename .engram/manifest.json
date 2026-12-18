@@ -328,6 +328,14 @@
       "sessions": 0,
       "memories": 4,
       "prompts": 0
+    },
+    {
+      "id": "f67ef9ed",
+      "created_by": "Santigec",
+      "created_at": "2026-12-18T19:51:49Z",
+      "sessions": 0,
+      "memories": 2,
+      "prompts": 0
     }
   ]
 }
