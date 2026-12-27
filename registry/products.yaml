@@ -3,6 +3,7 @@
   "catalog_schema": "tribe/schemas/product-catalog.schema.json",
   "order_schema": "tribe/schemas/order-schema.yaml",
   "catalogs": [
+    "tribe/knowledge/product-catalog/keychains.yaml",
     "tribe/knowledge/product-catalog/mugs.yaml",
     "tribe/knowledge/product-catalog/tumblers.yaml",
     "tribe/knowledge/product-catalog/shirts.yaml",

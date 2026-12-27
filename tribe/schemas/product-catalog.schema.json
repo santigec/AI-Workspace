@@ -49,6 +49,7 @@
         },
         "family": {
           "enum": [
+            "keychain",
             "mug",
             "tumbler",
             "shirt",

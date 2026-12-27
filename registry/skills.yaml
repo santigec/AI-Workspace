@@ -194,6 +194,18 @@
       "recommends_next": [],
       "evaluation_cases": []
     },
+    "imagenes-llavero": {
+      "domain": "tribe",
+      "owner": "tribe",
+      "path": "tribe/skills/imagenes-llavero/SKILL.md",
+      "version": "0.1.0",
+      "status": "alpha",
+      "requires_before": [],
+      "recommends_next": [
+        "print-ready-qa"
+      ],
+      "evaluation_cases": []
+    },
     "mug-sublimation": {
       "domain": "tribe",
       "owner": "tribe",
@@ -658,6 +670,26 @@
       "conditional_steps": [
         "professional-writing",
         "technical-presentation"
+      ]
+    },
+    "imagenes-llavero": {
+      "path": "workflows/tribe/imagenes-llavero.md",
+      "status": "alpha",
+      "steps": [
+        "product-specs",
+        "image-analysis",
+        "image-generation",
+        "preserve-original-art",
+        "image-editing",
+        "sublimation-layout",
+        "resize-to-print",
+        "print-ready-qa"
+      ],
+      "conditional_steps": [
+        "image-analysis",
+        "image-generation",
+        "preserve-original-art",
+        "image-editing"
       ]
     },
     "mug-sublimation": {
